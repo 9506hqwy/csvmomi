@@ -1944,6 +1944,8 @@ public interface IVimClient
 
     System.Threading.Tasks.Task<ManagedObjectReference?> VStorageObjectCreateSnapshotEx_Task(ManagedObjectReference self, ID id, ManagedObjectReference datastore, string description, ID? snapshotId);
 
+    System.Threading.Tasks.Task<ManagedObjectReference?> VStorageObjectDeleteAllSnapshots_Task(ManagedObjectReference self, ID id, ManagedObjectReference datastore, bool deleteOnlyVanillaDisks, bool deleteOnlyVanillaDisksSpecified);
+
     System.Threading.Tasks.Task<ManagedObjectReference?> VStorageObjectDeleteSnapshotEx_Task(ManagedObjectReference self, ID id, ManagedObjectReference datastore, ID snapshotId);
 
     System.Threading.Tasks.Task<ManagedObjectReference?> VStorageObjectDeleteSnapshotEx2_Task(ManagedObjectReference self, ID id, ManagedObjectReference datastore, ID snapshotId);

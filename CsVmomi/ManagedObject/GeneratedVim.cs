@@ -8170,6 +8170,12 @@ public partial class VStorageObjectManagerBase : ManagedObject
         return ManagedObject.Create<Task>(res, this.Session);
     }
 
+    public async System.Threading.Tasks.Task<Task?> VStorageObjectDeleteAllSnapshots_Task(ID id, Datastore datastore, bool? deleteOnlyVanillaDisks)
+    {
+        var res = await this.Session.VimClient.VStorageObjectDeleteAllSnapshots_Task(this.VimReference, id, datastore.VimReference, deleteOnlyVanillaDisks ?? default, deleteOnlyVanillaDisks.HasValue).ConfigureAwait(false);
+        return ManagedObject.Create<Task>(res, this.Session);
+    }
+
     public async System.Threading.Tasks.Task<Task?> VStorageObjectDeleteSnapshotEx_Task(ID id, Datastore datastore, ID snapshotId)
     {
         var res = await this.Session.VimClient.VStorageObjectDeleteSnapshotEx_Task(this.VimReference, id, datastore.VimReference, snapshotId).ConfigureAwait(false);

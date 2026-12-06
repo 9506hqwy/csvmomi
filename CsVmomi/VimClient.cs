@@ -12531,6 +12531,22 @@ public class VimClient : IVimClient
         return res.VStorageObjectCreateSnapshotEx_TaskResponse.returnval;
     }
 
+    public async System.Threading.Tasks.Task<ManagedObjectReference?> VStorageObjectDeleteAllSnapshots_Task(ManagedObjectReference self, ID id, ManagedObjectReference datastore, bool deleteOnlyVanillaDisks, bool deleteOnlyVanillaDisksSpecified)
+    {
+        var req = new VStorageObjectDeleteAllSnapshotsRequestType
+        {
+            _this = self,
+            id = id,
+            datastore = datastore,
+            deleteOnlyVanillaDisks = deleteOnlyVanillaDisks,
+            deleteOnlyVanillaDisksSpecified = deleteOnlyVanillaDisksSpecified,
+        };
+
+        var res = await this.inner.VStorageObjectDeleteAllSnapshots_TaskAsync(req).ConfigureAwait(false);
+
+        return res.VStorageObjectDeleteAllSnapshots_TaskResponse.returnval;
+    }
+
     public async System.Threading.Tasks.Task<ManagedObjectReference?> VStorageObjectDeleteSnapshotEx_Task(ManagedObjectReference self, ID id, ManagedObjectReference datastore, ID snapshotId)
     {
         var req = new VStorageObjectDeleteSnapshotExRequestType
