@@ -39,7 +39,7 @@ public class EamClient : IEamClient
         }
 
         var container = this.inner.InnerChannel
-            .GetProperty<IHttpCookieContainerManager>()!
+            .GetProperty<IHttpCookieContainerManager>()
             .CookieContainer;
 
         foreach (var c in cookie.OfType<System.Net.Cookie>())

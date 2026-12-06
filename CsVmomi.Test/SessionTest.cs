@@ -17,10 +17,7 @@ public class SessionTest
     [TestCleanup]
     public void Cleanup()
     {
-        if (this.session != null)
-        {
-            this.session.SessionManager!.Logout().Wait();
-        }
+        this.session?.SessionManager!.Logout().Wait();
     }
 
     [TestMethod]

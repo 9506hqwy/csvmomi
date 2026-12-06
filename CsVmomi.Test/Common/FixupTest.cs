@@ -34,7 +34,7 @@ public class FixupTest
         var configManager = host!.GetPropertyConfigManager().Result;
         var system = ManagedObject.Create<HostDatastoreSystem>(configManager.datastoreSystem, this.session);
 
-        var ds = vm!.FindFirstUpper<Datastore>().Result;
+        var ds = vm.FindFirstUpper<Datastore>().Result;
 
         this.session.MessageToolBox.Fixup = Fixup.FixupNamespaceNotPreserve();
 

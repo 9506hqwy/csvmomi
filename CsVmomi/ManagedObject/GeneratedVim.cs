@@ -572,7 +572,7 @@ public partial class ContainerView : ManagedObjectView
     public async System.Threading.Tasks.Task<bool> GetPropertyRecursive()
     {
         var obj = await this.GetProperty<bool>("recursive").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<string[]?> GetPropertyType()
@@ -594,7 +594,7 @@ public partial class CryptoManager : ManagedObject
     public async System.Threading.Tasks.Task<bool> GetPropertyEnabled()
     {
         var obj = await this.GetProperty<bool>("enabled").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task AddKey(CryptoKeyPlain key)
@@ -1612,7 +1612,7 @@ public partial class EventManager : ManagedObject
     public async System.Threading.Tasks.Task<int> GetPropertyMaxCollector()
     {
         var obj = await this.GetProperty<int>("maxCollector").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<EventHistoryCollector?> CreateCollectorForEvents(EventFilterSpec filter)
@@ -2387,7 +2387,7 @@ public partial class HostAccessManager : ManagedObject
     public async System.Threading.Tasks.Task<HostLockdownMode> GetPropertyLockdownMode()
     {
         var obj = await this.GetProperty<HostLockdownMode>("lockdownMode").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task ChangeAccessMode(string principal, bool isGroup, HostAccessMode accessMode)
@@ -5150,7 +5150,7 @@ public partial class HttpNfcLease : ManagedObject
     public async System.Threading.Tasks.Task<int> GetPropertyInitializeProgress()
     {
         var obj = await this.GetProperty<int>("initializeProgress").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<string> GetPropertyMode()
@@ -5162,13 +5162,13 @@ public partial class HttpNfcLease : ManagedObject
     public async System.Threading.Tasks.Task<HttpNfcLeaseState> GetPropertyState()
     {
         var obj = await this.GetProperty<HttpNfcLeaseState>("state").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<int> GetPropertyTransferProgress()
     {
         var obj = await this.GetProperty<int>("transferProgress").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task HttpNfcLeaseAbort(LocalizedMethodFault? fault)
@@ -5465,7 +5465,7 @@ public partial class LicenseManager : ManagedObject
     public async System.Threading.Tasks.Task<bool> GetPropertySourceAvailable()
     {
         var obj = await this.GetProperty<bool>("sourceAvailable").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<LicenseManagerLicenseInfo?> AddLicense(string licenseKey, KeyValue[]? labels)
@@ -5606,7 +5606,7 @@ public partial class ManagedEntity : ExtensibleManagedObject
     public async System.Threading.Tasks.Task<ManagedEntityStatus> GetPropertyConfigStatus()
     {
         var obj = await this.GetProperty<ManagedEntityStatus>("configStatus").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<CustomFieldValue[]?> GetPropertyCustomValue()
@@ -5642,7 +5642,7 @@ public partial class ManagedEntity : ExtensibleManagedObject
     public async System.Threading.Tasks.Task<ManagedEntityStatus> GetPropertyOverallStatus()
     {
         var obj = await this.GetProperty<ManagedEntityStatus>("overallStatus").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<ManagedEntity?> GetPropertyParent()
@@ -5976,7 +5976,7 @@ public partial class Profile : ManagedObject
     public async System.Threading.Tasks.Task<DateTime> GetPropertyCreatedTime()
     {
         var obj = await this.GetProperty<DateTime>("createdTime").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<ProfileDescription?> GetPropertyDescription()
@@ -5994,7 +5994,7 @@ public partial class Profile : ManagedObject
     public async System.Threading.Tasks.Task<DateTime> GetPropertyModifiedTime()
     {
         var obj = await this.GetProperty<DateTime>("modifiedTime").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<string> GetPropertyName()
@@ -6184,7 +6184,7 @@ public partial class PropertyFilter : ManagedObject
     public async System.Threading.Tasks.Task<bool> GetPropertyPartialUpdates()
     {
         var obj = await this.GetProperty<bool>("partialUpdates").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<PropertyFilterSpec> GetPropertySpec()
@@ -6507,7 +6507,7 @@ public partial class ServiceInstance : ManagedObject
     public async System.Threading.Tasks.Task<DateTime> GetPropertyServerClock()
     {
         var obj = await this.GetProperty<DateTime>("serverClock").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<DateTime> CurrentTime()
@@ -6908,7 +6908,7 @@ public partial class TaskManager : ManagedObject
     public async System.Threading.Tasks.Task<int> GetPropertyMaxCollector()
     {
         var obj = await this.GetProperty<int>("maxCollector").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<Task[]?> GetPropertyRecentTask()
@@ -7510,7 +7510,7 @@ public partial class VirtualMachine : ManagedEntity
     public async System.Threading.Tasks.Task<ManagedEntityStatus> GetPropertyGuestHeartbeatStatus()
     {
         var obj = await this.GetProperty<ManagedEntityStatus>("guestHeartbeatStatus").ConfigureAwait(false);
-        return obj!;
+        return obj;
     }
 
     public async System.Threading.Tasks.Task<VirtualMachineFileLayout?> GetPropertyLayout()
