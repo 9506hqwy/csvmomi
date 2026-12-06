@@ -32,7 +32,6 @@ internal class PowerOnVm
         }
 
         var session = await Session.Get(url);
-        session.MessageToolBox.Fixup = Fixup.FixupNamespaceNotPreserve();
         _ = await session.SessionManager!.Login(args[1], args[2]);
         try
         {

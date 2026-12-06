@@ -24,7 +24,6 @@ static async System.Threading.Tasks.Task Work(string[] args)
     }
 
     var session = await Session.Get(new Uri(args[0]));
-    session.MessageToolBox.Fixup = Fixup.FixupNamespaceNotPreserve();
 
     var duration = TimeSpan.FromSeconds(600);
 
